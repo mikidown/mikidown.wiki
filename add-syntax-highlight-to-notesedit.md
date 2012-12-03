@@ -7,8 +7,8 @@ I generate the [new homepage](http://rnons.github.com/mikidown/) with the help o
 We will use the [QSyntaxHighlighter Class] in PyQt library.
 
 > The QSyntaxHighlighter class is a base class for implementing [QTextEdit] syntax highlighters. A syntax highlighter automatically highlights parts of the text in a [QTextEdit], or more generally in a QTextDocument.
-    To provide your own syntax highlighting, you must subclass QSyntaxHighlighter and reimplement highlightBlock().
-    QSyntaxHighlighter provides the setFormat() function which applies a given QTextCharFormat on the current text block.
+> To provide your own syntax highlighting, you must subclass QSyntaxHighlighter and reimplement highlightBlock().
+> QSyntaxHighlighter provides the setFormat() function which applies a given QTextCharFormat on the current text block.
 
 As I understand it, in `highlightBlock()`we need to 
 
